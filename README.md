@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi everyone, I'm HavanaEllis 🧠
 
-<!--
-**HavanaEllis/HavanaEllis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · Prototyping little ideas
 
-Here are some ideas to get you started:
+> Good evening! Cloud engineer — philosophy — Java 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Loves hiking
+- Weekends are for side projects and long walks
+- 🌱 Learning Finnish and Russian
+- 📍 Based in Turkey
+- 🔭 Currently building a notes app
+- CSS
+- APIs
+- type systems
+- 📚 Learning R and Bash
+- 🧪 Exploring testing
+- Python & Django
+- Lua
+- Kotlin
+- Go
+- Dart
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
